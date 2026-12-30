@@ -1,2 +1,2 @@
-SUPABASE_SECRET_KEY =sb_secret_M2q3Nh2Ls_6cjf0Esbgnew_ICS37yl
+
 SUPABASE_PUBLISHABLE_KEY =sb_publishable_1A6T5N_BGi2Uc7iS2qyYR_SK-8hMnk
